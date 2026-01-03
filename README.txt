@@ -1,0 +1,1 @@
+ارفع الملفات على GitHub Pages وضع oil_shop_complete.json في نفس المجلد.

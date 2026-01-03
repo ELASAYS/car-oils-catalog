@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منصة زيوت السيارات | موزعين معتمدين</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0f172a" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="brand">
+    <div class="logo">⚙️</div>
+    <div>
+      <strong>منصة زيوت السيارات</strong><br>
+      <small>بوابة الموزعين المعتمدين</small>
+    </div>
+  </div>
+  <div class="actions">
+    <button id="installAppBtn" class="btn ghost">تثبيت</button>
+    <button class="btn primary" onclick="bulkInquiry()">قائمة أسعار الجملة</button>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="filters">
+    <input id="searchInput" placeholder="بحث باسم المنتج">
+    <select id="packFilter">
+      <option value="all">كل العبوات</option>
+      <option value="4">4 لتر</option>
+      <option value="20">20 لتر</option>
+    </select>
+    <button class="btn secondary" onclick="applyFilters()">بحث</button>
+  </section>
+
+  <table class="products">
+    <thead>
+      <tr>
+        <th>المنتج</th>
+        <th>العبوة</th>
+        <th>سعر الجملة</th>
+        <th>طلب</th>
+      </tr>
+    </thead>
+    <tbody id="productsBody"></tbody>
+  </table>
+
+</main>
+
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
+</script>
+</body>
+</html>

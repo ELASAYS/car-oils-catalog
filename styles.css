@@ -1,0 +1,12 @@
+body{margin:0;font-family:Cairo,sans-serif;background:#f8fafc}
+.header{background:#0f172a;color:#fff;padding:12px;display:flex;justify-content:space-between}
+.container{padding:16px}
+.filters{display:flex;gap:10px;margin-bottom:12px}
+input,select{padding:8px;border-radius:6px;border:1px solid #ccc}
+.btn{padding:8px 12px;border:none;border-radius:6px;cursor:pointer}
+.primary{background:#2563eb;color:#fff}
+.secondary{background:#0f172a;color:#fff}
+.ghost{background:#374151;color:#fff}
+.products{width:100%;border-collapse:collapse;background:#fff}
+.products th,.products td{padding:10px;border-bottom:1px solid #e5e7eb}
+.products th{text-align:right;background:#f1f5f9}
